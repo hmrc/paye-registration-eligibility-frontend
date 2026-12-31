@@ -6,7 +6,7 @@ app.phaseBanner1                                    = This is a new service - yo
 app.phaseBanner2                                    = feedback (opens in new tab)
 app.phaseBanner3                                    = will help us to improve it.
 
-service.name                                        = Register an employer for PAYE
+service.name                                        = Register as an employer for PAYE
 app.title                                           = Register an employer for PAYE
 
 getpagehelp.linkText                                = Is this page not working properly? (opens in new tab)
