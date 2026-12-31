@@ -6,7 +6,7 @@ app.phaseBanner1                                                                
 app.phaseBanner2                                                                = adborth (yn agor tab newydd)
 app.phaseBanner3                                                                = yn ein helpu i’w wella.
 
-service.name                                                                    = Cofrestru fel cyflogwr ar gyfer TWE
+service.name                                                                    = Cofrestru fel cyflogwr ar gyfer PAYE
 app.title                                                                       = Cofrestru fel cyflogwr ar gyfer TWE
 
 getpagehelp.linkText                                                            = A yw’r dudalen hon yn gweithio’n iawn? (yn agor tab newydd)
